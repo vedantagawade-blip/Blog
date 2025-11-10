@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atharva Jagtap | IT Learning Blog</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Atharva Jagtap</h1>
+            <p class="subtitle">Information Technology Dept. | 2nd Year | 3rd Semester</p>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <div class="container">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#subjects">Subjects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="about" class="about container">
+        <h2>About Me</h2>
+        <p>
+            Hi! I’m <strong>Atharva Jagtap</strong>, a student of the <strong>Information Technology Department</strong>.
+            I’m currently studying in my <strong>2nd Year (3rd Semester)</strong>. I’m passionate about technology,
+            coding, and understanding how data and software work together.  
+            Through this blog, I’m sharing my learning journey across five key IT subjects: DSA, HTML, CSS, SQL, and Python.
+        </p>
+    </section>
+
+    <section id="subjects" class="subjects container">
+        <h2>My Subjects & Learning Journey</h2>
+
+        <!-- DSA -->
+        <div class="subject">
+            <h3>💻 Data Structures & Algorithms (DSA)</h3>
+            <p>
+                DSA builds the foundation of programming logic. It focuses on how data is stored, accessed, and processed efficiently.
+                It’s essential for coding interviews and real-world applications like search engines, compilers, and databases.
+            </p>
+            <h4>Key Topics:</h4>
+            <ul>
+                <li><strong>Arrays & Linked Lists:</strong> Sequential and dynamic data storage.<br>
+                    <code>int arr[5] = {1,2,3,4,5};</code><br>
+                    <code>struct Node { int data; Node* next; };</code>
+                </li>
+                <li><strong>Stacks & Queues:</strong> Used in undo/redo, recursion, and CPU scheduling.<br>
+                    <code>stack<int> s; s.push(10); s.pop();</code><br>
+                    <code>queue<int> q; q.push(5); q.pop();</code>
+                </li>
+                <li><strong>Trees & Graphs:</strong> Hierarchical and network data representations.<br>
+                    <code>struct Node { int data; Node* left; Node* right; };</code><br>
+                    Graphs model networks like social media and routes.
+                </li>
+                <li><strong>Sorting & Searching:</strong> Bubble Sort, Merge Sort, Binary Search improve performance.<br>
+                    <code>if(arr[mid] == key) return mid;</code>
+                </li>
+            </ul>
+            <p><em>Applications:</em> Search engines, routing algorithms, data compression, compilers.</p>
+        </div>
+
+        <!-- HTML -->
+        <div class="subject">
+            <h3>🌐 HTML (HyperText Markup Language)</h3>
+            <p>
+                HTML defines the structure and content of every webpage. It uses elements and tags to display text, images, links, forms, and more.
+            </p>
+            <h4>Key Topics:</h4>
+            <ul>
+                <li><strong>Page Structure:</strong> Basic layout using <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, and <code>&lt;body&gt;</code>.<br>
+                    <code>&lt;h1&gt;Welcome to My Blog&lt;/h1&gt;</code>
+                </li>
+                <li><strong>Forms & Inputs:</strong> Collecting data from users.<br>
+                    <code>&lt;form&gt;&lt;input type="text" placeholder="Your Name"&gt;&lt;/form&gt;</code>
+                </li>
+                <li><strong>Media Embedding:</strong> Add images, videos, and audio.<br>
+                    <code>&lt;img src="photo.jpg" alt="Atharva"&gt;</code>
+                </li>
+                <li><strong>Semantic HTML:</strong> Tags like <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;article&gt;</code> make the page SEO-friendly.</li>
+            </ul>
+            <p><em>Applications:</em> Website structure, SEO optimization, accessibility.</p>
+        </div>
+
+        <!-- CSS -->
+        <div class="subject">
+            <h3>🎨 CSS (Cascading Style Sheets)</h3>
+            <p>
+                CSS adds life to web pages. It handles styling, layout, colors, spacing, and responsive design. You learn how to make websites attractive and professional.
+            </p>
+            <h4>Key Topics:</h4>
+            <ul>
+                <li><strong>Selectors & Styling:</strong> Apply design to elements.<br>
+                    <code>h1 { color: #00c8ff; }</code>
+                </li>
+                <li><strong>Flexbox & Grid:</strong> Create responsive layouts.<br>
+                    <code>.container { display: flex; justify-content: space-around; }</code>
+                </li>
+                <li><strong>Animations & Transitions:</strong> Smooth motion effects for buttons and components.<br>
+                    <code>@keyframes fadeIn { from{opacity:0;} to{opacity:1;} }</code>
+                </li>
+                <li><strong>Media Queries:</strong> Mobile-friendly design.<br>
+                    <code>@media (max-width:600px){ body{ font-size:14px; } }</code>
+                </li>
+            </ul>
+            <p><em>Applications:</em> Responsive websites, dashboards, and UI design systems.</p>
+        </div>
+
+        <!-- SQL -->
+        <div class="subject">
+            <h3>🗄 SQL (Structured Query Language)</h3>
+            <p>
+                SQL is the language used to communicate with databases. It allows creation, modification, and querying of relational data efficiently.
+            </p>
+            <h4>Key Topics:</h4>
+            <ul>
+                <li><strong>Table Management:</strong> Creating, inserting, and deleting records.<br>
+                    <code>CREATE TABLE Students(id INT, name VARCHAR(50));</code>
+                </li>
+                <li><strong>Data Retrieval:</strong> Use <code>SELECT</code> to filter and fetch information.<br>
+                    <code>SELECT name FROM Students WHERE marks > 80;</code>
+                </li>
+                <li><strong>Joins & Relationships:</strong> Connect multiple tables.<br>
+                    <code>SELECT S.name, M.subject FROM Students S JOIN Marks M ON S.id = M.sid;</code>
+                </li>
+                <li><strong>Aggregation & Grouping:</strong> Summaries of large datasets.<br>
+                    <code>SELECT department, AVG(salary) FROM Employees GROUP BY department;</code>
+                </li>
+            </ul>
+            <p><em>Applications:</em> Databases in web apps, data analytics, finance, and healthcare.</p>
+        </div>
+
+        <!-- Python -->
+        <div class="subject">
+            <h3>🐍 Python Programming</h3>
+            <p>
+                Python is one of the most versatile languages. It’s used in data analysis, AI, web apps, and automation. Its syntax is clean and beginner-friendly.
+            </p>
+            <h4>Key Topics:</h4>
+            <ul>
+                <li><strong>Syntax & Loops:</strong> Writing clean and structured code.<br>
+                    <code>for i in range(5): print("Python Rocks!")</code>
+                </li>
+                <li><strong>Functions & Modules:</strong> Code reuse and modularity.<br>
+                    <code>def add(a,b): return a+b</code>
+                </li>
+                <li><strong>Libraries:</strong> Powerful prebuilt tools.<br>
+                    <code>import pandas as pd; import numpy as np</code>
+                </li>
+                <li><strong>File Handling & APIs:</strong> Reading, writing, and connecting with web APIs.<br>
+                    <code>with open('data.txt','r') as f: print(f.read())</code>
+                </li>
+            </ul>
+            <p><em>Applications:</em> Data science, AI/ML, automation scripts, backend development.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact container">
+        <h2>Contact & Connect</h2>
+        <p>Interested in collaborating or discussing tech? Reach out anytime!</p>
+        <p>Email: <strong>atharva.jagtap@example.com</strong></p>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Atharva Jagtap | Designed with ❤ using HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
+</body>
+</html>

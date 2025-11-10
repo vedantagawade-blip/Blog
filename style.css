@@ -1,0 +1,125 @@
+/* Basic reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1f2233, #2e3150);
+    color: #e6e6e6;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 2rem 0;
+}
+
+/* Header */
+.header {
+    padding: 2rem 0;
+    text-align: center;
+    background: #111133;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+.logo {
+    color: #00c8ff;
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+.subtitle {
+    font-size: 1.1rem;
+    opacity: 0.8;
+    color: #ccc;
+}
+
+/* Navigation */
+.nav {
+    background: #1a1a40;
+}
+.nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 1rem 0;
+}
+.nav ul li {
+    margin: 0 1.5rem;
+}
+.nav ul li a {
+    color: #f5f5f5;
+    text-decoration: none;
+    font-weight: 600;
+}
+.nav ul li a:hover {
+    color: #00c8ff;
+}
+
+/* Sections */
+.about, .subjects, .contact {
+    margin-top: 2rem;
+    background: #2a2a4e;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+/* Section headings */
+.about h2, .subjects h2, .contact h2 {
+    color: #00c8ff;
+    font-size: 1.9rem;
+    margin-bottom: 1rem;
+}
+
+/* Subjects list */
+.subject {
+    margin-bottom: 2rem;
+}
+.subject h3 {
+    color: #00c8ff;
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+}
+.subject p {
+    margin-bottom: 0.8rem;
+    font-size: 1.05rem;
+}
+.subject h4 {
+    margin-top: 0.5rem;
+    color: #66d3ff;
+}
+.subject ul {
+    margin-left: 1.2rem;
+    list-style: disc;
+}
+.subject ul li {
+    margin-bottom: 0.6rem;
+}
+.subject code {
+    display: block;
+    background: #1b1b30;
+    color: #b5f0ff;
+    padding: 0.7rem;
+    margin: 0.5rem 0 1rem 0;
+    border-radius: 6px;
+    overflow-x: auto;
+}
+
+/* Contact & footer */
+.contact p {
+    font-size: 1.05rem;
+}
+.footer {
+    text-align: center;
+    padding: 1.5rem 0;
+    background: #111133;
+    margin-top: 3rem;
+}
+.footer p {
+    color: #888;
+    font-size: 0.9rem;
+}
